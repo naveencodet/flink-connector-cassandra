@@ -1,5 +1,8 @@
 name: FLINK-28901 repeat
-on: workflow_dispatch
+on:
+  push:
+    branches: [flink-28901-repeat]
+  workflow_dispatch:
 jobs:
   repeat:
     runs-on: ubuntu-latest
